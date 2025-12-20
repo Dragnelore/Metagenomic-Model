@@ -1,2 +1,3 @@
-# Metagenomic-Model
-Model that predict place with metagenome sequence
+тут вы найдете парсер
+как пользоваться?
+Пишем
